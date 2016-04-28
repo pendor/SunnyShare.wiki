@@ -9,5 +9,5 @@
 * Cache directory listing in index.html pages.  Have upload renew & replace.  Leave 404 handler as a fall-back.
 * Tag file for password: Maybe support .htaccess or something to allow password protecting directories.
 * Block direct requests for tag files: Make sure .noupload, etc. can't be retrieved.
-
-
+* Convert the chat thing to a announcement / sticky notes board?  Just UI change, but might be better received.
+* De-fang the initial boot / wipe the USB stick routines a bit.
