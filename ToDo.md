@@ -13,4 +13,4 @@
 * De-fang the initial boot / wipe the USB stick routines a bit.
 * See if hardware can both connect to an AP and also serve as another AP.  Bridge mode maybe?
 * Configure "home" AP.  Check for beacon at startup & periodically.  Connect (and if necessary disable AP) if available.  Allows logging in from home w/o switch to dead-end WiFi or wired ethernet.
-* Add rsync.
+* Add rsync => Auto rsync to "home" when detects home wifi.
