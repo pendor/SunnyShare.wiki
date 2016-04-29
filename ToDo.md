@@ -13,3 +13,4 @@
 * Configure "home" AP.  Check for beacon at startup & periodically.  Connect (and if necessary disable AP) if available.  Allows logging in from home w/o switch to dead-end WiFi or wired ethernet.
 * Add rsync => Auto rsync to "home" when detects home wifi.
 * Maybe home LAN based on https://wiki.openwrt.org/doc/howto/hardware.button
+* Configure dnsmasq to point all to sunny
